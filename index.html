@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emma / Anish Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="assistant-container">
+
+    <div class="top-controls">
+      <div class="mode-card">
+        <span class="mode-label">Assistant Mode</span>
+        <div class="toggle-wrap">
+          <span id="maleLabel" class="toggle-side">Anish</span>
+          <label class="switch">
+            <input type="checkbox" id="assistantToggle" checked />
+            <span class="slider"></span>
+          </label>
+          <span id="femaleLabel" class="toggle-side active">Emma</span>
+        </div>
+      </div>
+
+      <div class="top-btn-group">
+        <button id="wakeBtn" class="small-btn">Wake: Emma</button>
+        <button id="themeToggle" class="small-btn">Theme</button>
+      </div>
+    </div>
+
+    <div class="logo-wrap">
+      <img src="logo-female.jpg" alt="assistant logo" id="logo" />
+    </div>
+
+    <h1>
+      I'm <span id="name">Emma</span>, Your
+      <span id="va">Personal Assistant</span>
+    </h1>
+
+    <p id="status">System Ready</p>
+    <p id="commandPreview" class="command-preview">Say: Emma what is the time</p>
+
+    <div class="voice-wrap">
+      <div class="voice-ring ring-1"></div>
+      <div class="voice-ring ring-2"></div>
+      <div class="voice-ring ring-3"></div>
+      <img src="voice.gif" alt="voice animation" id="voice" />
+    </div>
+
+    <div class="controls">
+      <button id="btn">
+        <span id="btn-text">Click Here To Talk</span>
+      </button>
+    </div>
+
+    <div class="feature-grid">
+      <div class="panel chat-panel">
+        <div class="panel-head">
+          <h3>Conversation</h3>
+          <button id="clearHistory" class="small-btn">Clear</button>
+        </div>
+        <div id="chatHistory" class="chat-history"></div>
+      </div>
+
+      <div class="panel notes-panel">
+        <div class="panel-head">
+          <h3>Quick Notes</h3>
+          <button id="saveNote" class="small-btn">Save</button>
+        </div>
+        <textarea id="noteInput" placeholder="Write your notes here..."></textarea>
+      </div>
+
+      <div class="panel todo-panel">
+        <div class="panel-head">
+          <h3>To-Do List</h3>
+          <button id="addTodoBtn" class="small-btn">Add</button>
+        </div>
+        <div class="input-row">
+          <input type="text" id="todoInput" placeholder="Add a task..." />
+        </div>
+        <div id="todoList" class="todo-list"></div>
+      </div>
+
+      <div class="panel reminder-panel">
+        <div class="panel-head">
+          <h3>Reminder / Alarm</h3>
+          <button id="addReminderBtn" class="small-btn">Set</button>
+        </div>
+        <input type="text" id="reminderText" placeholder="Reminder text..." />
+        <div class="input-row triple-row">
+          <input type="number" id="reminderValue" min="1" placeholder="Time" />
+          <select id="reminderUnit">
+            <option value="seconds">Seconds</option>
+            <option value="minutes" selected>Minutes</option>
+            <option value="hours">Hours</option>
+          </select>
+        </div>
+        <div id="reminderList" class="reminder-list"></div>
+      </div>
+
+      <div class="panel weather-panel">
+        <div class="panel-head">
+          <h3>Weather by City</h3>
+          <button id="weatherBtn" class="small-btn">Get</button>
+        </div>
+        <div class="input-row">
+          <input type="text" id="weatherInput" placeholder="Enter city name..." />
+        </div>
+        <div id="weatherResult" class="info-result">Weather not loaded.</div>
+      </div>
+
+      <div class="panel calc-panel">
+        <div class="panel-head">
+          <h3>Mini Calculator</h3>
+          <button id="calcClear" class="small-btn">Reset</button>
+        </div>
+        <input type="text" id="calcInput" placeholder="e.g. 25*4+10" />
+        <button id="calcBtn" class="calc-btn">Calculate</button>
+        <p id="calcResult">Result: --</p>
+      </div>
+    </div>
+
+    <div class="command-box">
+      <h3>Try Saying</h3>
+      <div class="chips">
+        <span class="chip">Emma what is the time</span>
+        <span class="chip">Emma open youtube</span>
+        <span class="chip">Emma open instagram</span>
+        <span class="chip">Emma weather in Bhopal</span>
+        <span class="chip">Emma add task buy milk</span>
+        <span class="chip">Emma remind me in 2 minutes to drink water</span>
+        <span class="chip">Emma switch to male</span>
+        <span class="chip">Emma disable wake word</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
